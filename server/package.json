@@ -1,0 +1,18 @@
+{
+  "name": "gov-scheme-fraud-shield-server",
+  "version": "1.0.0",
+  "description": "Node.js + WebSocket + Bit-Packed MongoDB Gateway for Government Scheme Fraud Detection",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test test_bit_storage.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "mongodb": "^7.10.0",
+    "mongodb-memory-server": "^12.0.0",
+    "ws": "^8.18.0"
+  }
+}
